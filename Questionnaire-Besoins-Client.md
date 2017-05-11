@@ -19,25 +19,31 @@ Quelles fonctionnalités à développer ?
 Pouvez-vous nous développer la gestion utilisateur ?   
 Comment est gérée la régie publicitaire ?   
 Avez-vous une BDD de client ? à mettre en place ?   
+Comment sont catégorisés les documents (classement par type, année, autres) ?
+  
 
-# Fonctionnalités
-## Utilisateurs   
-Super administrateur AKYOS - Syndic - Conseil syndical - Copropriétaire - Artisan (V2)   
+# Fonctionnalités   
 
-## Page d'accueil :   
+## Front-Office :   
 - Bouton demande de création de compte -> nom, prénom, adresse, mail -> renvoie un mail au syndic pour la création du compte. Le syndic renvoie un mail avec un nom d'utilisateur et un mot de passe pour la connexion.   
 - Formulaire de connexion implanté en plein centre de page   
 - Barre de navigation : onglets : Fonctionnalités - Tarifs - Démo   
 - Footer : Contact - Lien sur site AKYOS   
 
-## Back Office :   
-- Gestion des droits du groupe auxquels l'utilisateur appartient   
-- Gestion annuaire utilisateurs   
-- Gestion des documents par confidentialité (pdf ou jpg)   
-- Gestion d'envoi d'email   
+## Back-Office : 
+Quels sont les différents groupes d'utilisateurs ?
+Super administrateur AKYOS - Syndic - Conseil syndical - Copropriétaire - Artisan (V2) ?   
+Quelles sont les champs à mettre dans les formulaires utilisateurs ?   
+ -> nom - prénom - email - adresse - appartenance à quelle résidence - date d'aménagement ... ?  
+- Qui est ce qui créé les différents types de comptes ?   
+- Est ce que l'on fait un annuaire utilisateurs en les regroupant par propriété ?     
+- Y aura t'il un système de notification par email et un système de messagerie interne ?    
+- Moteur de recherche sur les documents bridé par niveau ?  
 - Option :   
-  + gestion des artisans : syndic choisit un artisan -> notification reçue par mail avec demande de devis et lien pour le poster sur l'application   
-  + régie publicitaire : achat d'emplacement publicitaire par les artisans (pub géré par AKYOS)  
+  + Pouvez-vous nous parler de la gestion des artisans ?
+ -> syndic choisit un artisan -> notification reçue par mail avec demande de devis et lien pour le poster sur l'application   
+  + Pouvez-vous nous parler de la régie publicitaire ?
+ -> achat d'emplacement publicitaire par les artisans (pub géré par AKYOS)  
 
 
 
