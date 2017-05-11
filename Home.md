@@ -4,5 +4,5 @@ Développé sous Symfony 3
 
 ## Equipe de projet
 - Virginie Capdevielle
-- Stéphane Ratsimba
+- Stéphane Ratsimbazafy
 - Jean-Marie Labesse
