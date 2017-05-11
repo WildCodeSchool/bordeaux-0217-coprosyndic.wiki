@@ -1,17 +1,24 @@
+Cette application est destinée aux Syndic (niveau 1) qui sont dans l'obligation d'informer le conseil du syndic ainsi que les copropriétaires, des décisions, évènements, travaux pris sur la gestion de leurs Résidences.
+Il s'agit d'une application de gestion de document de différents types (pdf, jpeg) et différents niveaux de confidentialité.   
+En option, il conviendra de créer une connexion pour les artisans permettant de répondre aux besoins du syndic en postant des devis, et toutes autres informations. Ils pourront acheter un emplacement publicitaire.   
+Il y aura une partie front-office pour présenter l'application et le formulaire de connexion, ainsi qu'une partie back-office destiné aux utilisateurs.
+
 # Généralités
-Quel est le nom de votre site internet ?  
-Avez-vous à l'esprit des sites similaires à vos idées ?  
+Quel est le nom de domaine de votre site internet ?  
+Avez-vous un hébergement et si oui, pouvez-vous nous fournir les code d'accès (identifiant et mot de passe) ainsi que le code ftp du serveur?
  
-# Image de Marque
+# Design
 Avez-vous une charte graphique à respecter ? un logo ?  
 Existe-il des applications similaires ?   
+Avez-vous un souhait pour l'agencement de l'application (menu, onglet, footer, affichage des documents...) ?   
+  
 
 # Contenu
 Conserver le contenu existant ?   
 Quelles fonctionnalités à développer ?   
 Pouvez-vous nous développer la gestion utilisateur ?   
 Comment est gérée la régie publicitaire ?   
-Avez-vous une bdd de client ? à mettre en place ?   
+Avez-vous une BDD de client ? à mettre en place ?   
 
 # Fonctionnalités
 ## Utilisateurs   
