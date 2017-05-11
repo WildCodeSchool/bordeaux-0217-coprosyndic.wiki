@@ -4,26 +4,24 @@ En option, il conviendra de créer une connexion pour les artisans permettant de
 Il y aura une partie front-office pour présenter l'application et le formulaire de connexion, ainsi qu'une partie back-office destiné aux utilisateurs.
 
 # Généralités
-Quel est le nom de domaine de votre site internet ?  
-Avez-vous un hébergement et si oui, pouvez-vous nous fournir les code d'accès (identifiant et mot de passe) ainsi que le code ftp du serveur?
+- Quel est le nom de domaine de votre site internet ?  
+- Avez-vous un hébergement et si oui, pouvez-vous nous fournir les code d'accès (identifiant et mot de passe) ainsi que le code ftp du serveur?
  
 # Design
-Avez-vous une charte graphique à respecter ? un logo ?  
-Existe-il des applications similaires ?   
-Avez-vous un souhait pour l'agencement de l'application (menu, onglet, footer, affichage des documents...) ?   
-  
+- Avez-vous une charte graphique à respecter ? un logo ?  
+- Existe-il des applications similaires ?   
+- Avez-vous un souhait pour l'agencement de l'application (menu, onglet, footer, affichage des documents...) ?     
 
 # Contenu
-Conserver le contenu existant ?   
-Quelles fonctionnalités à développer ?   
-Pouvez-vous nous développer la gestion utilisateur ?   
-Comment est gérée la régie publicitaire ?   
-Avez-vous une BDD de client ? à mettre en place ?   
-Comment sont catégorisés les documents (classement par type, année, autres) ?
+- Conserver le contenu existant ?   
+- Quelles fonctionnalités à développer ?   
+- Pouvez-vous nous développer la gestion utilisateur ?   
+- Comment est gérée la régie publicitaire ?   
+- Avez-vous une BDD de client ? à mettre en place ?   
+- Comment sont catégorisés les documents (classement par type, année, autres) ?
   
 
 # Fonctionnalités   
-
 ## Front-Office :   
 - Bouton demande de création de compte -> nom, prénom, adresse, mail -> renvoie un mail au syndic pour la création du compte. Le syndic renvoie un mail avec un nom d'utilisateur et un mot de passe pour la connexion.   
 - Formulaire de connexion implanté en plein centre de page   
@@ -31,9 +29,9 @@ Comment sont catégorisés les documents (classement par type, année, autres) ?
 - Footer : Contact - Lien sur site AKYOS   
 
 ## Back-Office : 
-Quels sont les différents groupes d'utilisateurs ?
-Super administrateur AKYOS - Syndic - Conseil syndical - Copropriétaire - Artisan (V2) ?   
-Quelles sont les champs à mettre dans les formulaires utilisateurs ?   
+- Quels sont les différents groupes d'utilisateurs ?
+- Super administrateur AKYOS - Syndic - Conseil syndical - Copropriétaire - Artisan (V2) ?   
+- Quelles sont les champs à mettre dans les formulaires utilisateurs ?   
  -> nom - prénom - email - adresse - appartenance à quelle résidence - date d'aménagement ... ?  
 - Qui est ce qui créé les différents types de comptes ?   
 - Est ce que l'on fait un annuaire utilisateurs en les regroupant par propriété ?     
