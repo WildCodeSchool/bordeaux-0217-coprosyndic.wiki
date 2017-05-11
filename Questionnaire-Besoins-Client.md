@@ -1,4 +1,4 @@
-Cette application est destinée aux Syndic (niveau 1) qui sont dans l'obligation d'informer le conseil du syndic ainsi que les copropriétaires, des décisions, évènements, travaux pris sur la gestion de leurs Résidences.
+Cette application est destinée aux Syndic qui sont dans l'obligation d'informer le conseil du syndic ainsi que les copropriétaires, des décisions, événements, travaux pris sur la gestion de leurs Résidences.
 Il s'agit d'une application de gestion de document de différents types (pdf, jpeg) et différents niveaux de confidentialité.   
 En option, il conviendra de créer une connexion pour les artisans permettant de répondre aux besoins du syndic en postant des devis, et toutes autres informations. Ils pourront acheter un emplacement publicitaire.   
 Il y aura une partie front-office pour présenter l'application et le formulaire de connexion, ainsi qu'une partie back-office destiné aux utilisateurs.
@@ -19,6 +19,7 @@ Il y aura une partie front-office pour présenter l'application et le formulaire
 - Comment est gérée la régie publicitaire ?   
 - Avez-vous une BDD de client ? à mettre en place ?   
 - Comment sont catégorisés les documents (classement par type, année, autres) ?
+- Tarifs : différents types ? quelles différences ? quels tarifs ?
   
 
 # Fonctionnalités   
