@@ -43,7 +43,7 @@ Il y aura une partie front-office pour présenter l'application et le formulaire
   + Pouvez-vous nous parler de la régie publicitaire ?
  -> achat d'emplacement publicitaire par les artisans (pub géré par AKYOS) 
 
-# Info Client
+# Infos Client
 
 - Téléphone
     - 03 80 10 23 57
