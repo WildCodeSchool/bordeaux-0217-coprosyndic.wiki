@@ -1,1 +1,8 @@
-Welcome to the bdx-1702-coprosyndic wiki!
+# Projet CoproSyndic
+Application web de gestion des copropriétés
+Développé sous Symfony 3
+
+## Equipe de projet
+- Virginie Capdevielle
+- Stéphane Ratsimba
+- Jean-Marie Labesse
