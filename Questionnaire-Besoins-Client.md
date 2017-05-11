@@ -41,7 +41,21 @@ Il y aura une partie front-office pour présenter l'application et le formulaire
   + Pouvez-vous nous parler de la gestion des artisans ?
  -> syndic choisit un artisan -> notification reçue par mail avec demande de devis et lien pour le poster sur l'application   
   + Pouvez-vous nous parler de la régie publicitaire ?
- -> achat d'emplacement publicitaire par les artisans (pub géré par AKYOS)  
+ -> achat d'emplacement publicitaire par les artisans (pub géré par AKYOS) 
+
+# Info Client
+
+- Téléphone
+    - 03 80 10 23 57
+    - 06 29 88 44 88 (Olivier)
+    - 06 03 36 00 23 (Aubin)
+
+- Adresse
+Parc Valmy - 8F Rue Jeanne Barret - 21000 DIJON
+
+- Site et Email
+www.akyos.com  -  info@akyos.com
+ 
 
 
 
