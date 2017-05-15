@@ -13,7 +13,6 @@ Il y aura une partie front-office pour présenter l'application et le formulaire
 - Avez-vous un souhait pour l'agencement de l'application (menu, onglet, footer, affichage des documents...) ?     
 
 # Contenu
-- Conserver le contenu existant ?   
 - Quelles fonctionnalités à développer ?   
 - Pouvez-vous nous développer la gestion utilisateur ?   
 - Comment est gérée la régie publicitaire ?   
