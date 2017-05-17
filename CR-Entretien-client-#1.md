@@ -6,14 +6,14 @@ La société Akyos souhaite développer une application web destinée à la gest
 Cette application est destinée aux Syndic qui sont dans l'obligation d'informer le conseil du syndic ainsi que les copropriétaires, des décisions, événements, travaux pris sur la gestion de leurs Résidences. Il s'agit d'une application de gestion de document de différents types et différents niveaux de confidentialité.
 
 ## Généralités
-Le nom de domaine n’est pas défini à l’heure actuelle. 
-Le nom souhaité, à savoir _macopro.fr_ n’est actuellement plus disponible.
-Il existe des applications similaires actuellement disponibles sur internet, telle que la solution proposée par www.seiitra.com.
+Le nom de domaine n’est pas défini à l’heure actuelle.    
+Le nom souhaité, à savoir _macopro.fr_ n’est actuellement plus disponible.    
+Il existe des applications similaires actuellement disponibles sur internet, telle que la solution proposée par www.seiitra.com.     
 Le but est de vendre cette application aux entreprises qui proposent des services de syndicats de propriétés, ou à des copropriétaires qui forment leur propre syndicat.
 
 
 ## Fonctionnalités Front-Office
-Le site en front-office servira de vitrine à l’application. Il permettra de mettre en évidence le fonctionnement et les avantages de celle-ci, et sera donc constitué uniquement de cinq sections :
+Le site en front-office servira de vitrine à l’application. Il permettra de mettre en évidence le fonctionnement et les avantages de celle-ci, et sera donc constitué uniquement de cinq sections :  
 -Section ‘Accueil’ intégrant les liens vers les différentes sections et le système de connexion à l’application ;
 -Section ‘Fonctionnement’ intégrant les principales fonctionnalités et leurs avantages ;
 -Section ‘Démo’ intégrant une vidéo de démonstration de l’utilisation de la plateforme ;
