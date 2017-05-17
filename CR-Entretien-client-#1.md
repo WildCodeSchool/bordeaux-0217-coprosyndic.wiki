@@ -38,11 +38,11 @@ Le membre du Conseil Syndical a un statut particulier par rapport à un copropri
 
 ### Gestion des documents
 Les documents seront classifiés par catégories et par niveau de confidentialité.
-Ils pourront être diffusés
-	soit à toutes les copropriétés gérées par le syndicat,
-	soit à une ou plusieurs copropriétés, au choix du syndicat,
-	soit à tous les copropriétaires d’une copropriété,
-	soit à un ou plusieurs copropriétaires, au choix du syndicat.
+Ils pourront être diffusés          
+	- soit à toutes les copropriétés gérées par le syndicat,        
+	- soit à une ou plusieurs copropriétés, au choix du syndicat,       
+	- soit à tous les copropriétaires d’une copropriété,       
+	- soit à un ou plusieurs copropriétaires, au choix du syndicat.        
 
 Les documents qui seront chargés sur la plateforme seront au format .pdf, .doc, .xls.     
 Les documents de type .pdf seront directement consultables sur l’application, tandis que les autres seront uniquement téléchargeables.
