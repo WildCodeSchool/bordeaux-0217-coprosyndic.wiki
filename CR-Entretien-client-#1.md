@@ -11,7 +11,7 @@ Il existe des applications similaires actuellement disponibles sur internet, tel
 Le but est de vendre cette application aux entreprises qui proposent des services de syndicats de propriétés, ou à des copropriétaires qui forment leur propre syndicat.
 
 ## Fonctionnalités Front-Office
-Le site en front-office servira de vitrine à l’application. Il permettra de mettre en évidence le fonctionnement et les avantages de celle-ci, et sera donc constitué uniquement de quatres sections :
+Le site en front-office servira de vitrine à l’application. Il permettra de mettre en évidence le fonctionnement et les avantages de celle-ci, et sera donc constitué uniquement de 5 sections :
 + Section ‘Accueil’ intégrant les liens vers les différentes sections et le système de connexion à l’application ;
 + Section ‘Fonctionnement’ intégrant les principales fonctionnalités et leurs avantages ;
 + Section ‘Démo’ intégrant une vidéo de démonstration de l’utilisation de la plateforme ;
