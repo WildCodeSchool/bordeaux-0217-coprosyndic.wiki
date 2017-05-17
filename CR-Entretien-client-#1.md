@@ -14,11 +14,11 @@ Le but est de vendre cette application aux entreprises qui proposent des service
 
 ## Fonctionnalités Front-Office
 Le site en front-office servira de vitrine à l’application. Il permettra de mettre en évidence le fonctionnement et les avantages de celle-ci, et sera donc constitué uniquement de cinq sections :        
-  -Section ‘Accueil’ intégrant les liens vers les différentes sections et le système de connexion à l’application ;     
-  -Section ‘Fonctionnement’ intégrant les principales fonctionnalités et leurs avantages ;      
-  -Section ‘Démo’ intégrant une vidéo de démonstration de l’utilisation de la plateforme ;       
-  -Section ‘Tarifs’ intégrant les différents modes d’abonnement à l’application ;       
-  -Section ‘Contact’ intégrant les coordonnées de la société ainsi qu’un formulaire de contact.       
+  → Section ‘Accueil’ intégrant les liens vers les différentes sections et le système de connexion à l’application ;     
+  → Section ‘Fonctionnement’ intégrant les principales fonctionnalités et leurs avantages ;      
+  → Section ‘Démo’ intégrant une vidéo de démonstration de l’utilisation de la plateforme ;       
+  → Section ‘Tarifs’ intégrant les différents modes d’abonnement à l’application ;       
+  → Section ‘Contact’ intégrant les coordonnées de la société ainsi qu’un formulaire de contact.       
 
 Le wireframe présenté correspondant à ces prescriptions servira donc de support visuel pour l’élaboration de la maquette à présenter au prochain entretien.
 
