@@ -44,21 +44,21 @@ Ils pourront être diffusés
 	soit à tous les copropriétaires d’une copropriété,
 	soit à un ou plusieurs copropriétaires, au choix du syndicat.
 
-Les documents qui seront chargés sur la plateforme seront au format .pdf, .doc, .xls.
+Les documents qui seront chargés sur la plateforme seront au format .pdf, .doc, .xls.     
 Les documents de type .pdf seront directement consultables sur l’application, tandis que les autres seront uniquement téléchargeables.
 
 ### Communication interne
-Afin de communiquer des informations rapidement, un annuaire des copropriétaires sera disponible pour les comptes Syndic.
-Ceux-ci pourront soit envoyer un message à partir des informations saisies par le copropriétaire dans son profil (email).
+Afin de communiquer des informations rapidement, un annuaire des copropriétaires sera disponible pour les comptes Syndic.      
+Ceux-ci pourront soit envoyer un message à partir des informations saisies par le copropriétaire dans son profil (email).     
 
-Une fiche récapitulative du syndicat pourra être générée depuis son profil afin de la diffuser hors du cadre de l’application.
-Cette fiche regroupera l’ensemble des informations du syndicat, ainsi que la liste des copropriétés qu’il gère par l’intermédiaire de la plateforme.
+Une fiche récapitulative du syndicat pourra être générée depuis son profil afin de la diffuser hors du cadre de l’application.      
+Cette fiche regroupera l’ensemble des informations du syndicat, ainsi que la liste des copropriétés qu’il gère par l’intermédiaire de la plateforme.    
 
 ### Moteur de recherche interne
-Un moteur de recherche disponible par n’importe quel compte permettra de retrouver facilement un document en particulier.
-Ce moteur de recherche se basera sur le titre du document.
-Il générera une liste de documents qui permettront d'accéder directement à ceux-ci.
-Les résultats seront filtrés selon le niveau de confidentialité auquel l’utilisateur est affecté.
+Un moteur de recherche disponible par n’importe quel compte permettra de retrouver facilement un document en particulier.    
+Ce moteur de recherche se basera sur le titre du document.    
+Il générera une liste de documents qui permettront d'accéder directement à ceux-ci.    
+Les résultats seront filtrés selon le niveau de confidentialité auquel l’utilisateur est affecté.     
 
 ### Informations relatives aux utilisateurs
 Pour chaque type d’utilisateur (hors super-admin), un formulaire de saisie d’informations sera généré à l’inscription. Les champs à saisir différeront en fonction du type d’utilisateur.
