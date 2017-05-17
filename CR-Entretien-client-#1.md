@@ -67,7 +67,7 @@ _Par exemple : pour les comptes ‘Copropriétaires’, un champ ‘Locataire’
 
 _Autre exemple : pour les comptes ‘Syndic’, un champ ‘Commentaire interne’, sera modifiable pour ajouter des notes sur un copropriétaire en particulier. Ce champ est alors caché pour les autres types de comptes._
 
-Les différents champs à saisir par type d’utilisateur seront définis pour le prochain entretien.
+Les différents champs à saisir par type d’utilisateur seront définis pour **le prochain entretien.**
 
 ## Prochain entretien
 ### Date : 
@@ -80,13 +80,13 @@ Lundi 22 Mai 2017 à 11h00
 
 ***
 
-## Équipe de développement 
+## Notre Équipe de développement 
 Virginie CAPDEVIELLE  
 Stéphane RATSIMBAZAFY LIVA  
 Jean-Marie LABESSE  
 wcs.coprosyndic@gmail.com  
 
-## Client 
+## Nos Clients
 Aubin AMARDEIL  
 AKYOS SARL  
 aubin.amardeil@akyos.com  
